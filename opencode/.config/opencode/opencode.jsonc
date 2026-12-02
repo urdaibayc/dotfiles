@@ -2,8 +2,8 @@
   "$schema": "https://opencode.ai/config.json",
   "lsp": true,
   "skills": [
-    "{env:HOME}/code/my-agent/skills/custom",
-    "{env:HOME}/code/my-agent/skills/vendor"
+    "{env:HOME}/code/poca-agent/skills/custom",
+    "{env:HOME}/code/poca-agent/skills/vendor"
   ],
   "agents": {
     "worker-private": {
@@ -24,8 +24,8 @@
       "my-agent-skills": {
         "type": "local",
         "command": [
-          "{env:HOME}/code/my-agent/mcp/.venv/bin/python",
-          "{env:HOME}/code/my-agent/mcp/server.py"
+          "{env:HOME}/code/poca-agent/mcp/.venv/bin/python",
+          "{env:HOME}/code/poca-agent/mcp/server.py"
         ]
       }
     }
