@@ -37,3 +37,12 @@ pyenv install 3.12 && pyenv global 3.12
 ## Stow packages
 
 `bash`, `kitty`, `nvim`, `opencode`, `pio`, `zsh` (installed explicitly, never `stow .`).
+
+## OpenCode BigQuery export
+
+The `opencode` package also ships `~/.config/opencode-bq/`: an hourly OpenCode
+automation that mirrors the local OpenCode SQLite database into BigQuery
+(`urdaibayc-437101.opencode`). Source lives in
+`opencode/.config/opencode-bq/`; `sa.json` and `gcloud/` are local-only and
+gitignored. See `opencode/.config/opencode-bq/README.md` for setup and operations.
+

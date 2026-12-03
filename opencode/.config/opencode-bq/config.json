@@ -1,0 +1,26 @@
+{
+  "project": "urdaibayc-437101",
+  "dataset": "opencode",
+  "location": "US",
+  "db": "~/.local/share/opencode/opencode.db",
+  "exclude_tables": [
+    "credential",
+    "account",
+    "account_state",
+    "control_account",
+    "kv"
+  ],
+  "json_columns": [],
+  "timestamp_columns": [],
+  "create_dataset": true,
+  "apply_views": true,
+  "load_workers": 4,
+  "bq_binary": "bq",
+  "opencode_binary": "opencode",
+  "alert": {
+    "session": "ses_dc66358caffedMn55Jf2qwmART",
+    "resume": false,
+    "delivery": "queue",
+    "desktop": true
+  }
+}

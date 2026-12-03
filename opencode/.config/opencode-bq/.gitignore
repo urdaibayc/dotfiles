@@ -1,0 +1,6 @@
+sa.json
+gcloud/
+automation.id
+__pycache__/
+*.pyc
+*.log
